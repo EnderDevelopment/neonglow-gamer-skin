@@ -1,0 +1,195 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 64 64" shape-rendering="crispEdges">
+  <!-- Neon Girl Gamer Skin - Minecraft 64x64 layout (unwrapped) -->
+  <rect width="64" height="64" fill="#0b0b14"/>
+
+  <!-- ================= HEAD (front 8,8) ================= -->
+  <g>
+    <!-- head base: pale skin -->
+    <rect x="8" y="8" width="8" height="8" fill="#f2c9a8"/>
+    <!-- neon hair: cyan -->
+    <rect x="8" y="8" width="8" height="3" fill="#19f0ff"/>
+    <rect x="8" y="11" width="2" height="4" fill="#19f0ff"/>
+    <rect x="14" y="11" width="2" height="4" fill="#19f0ff"/>
+    <rect x="8" y="8" width="1" height="1" fill="#7dfcff"/>
+    <rect x="15" y="8" width="1" height="1" fill="#7dfcff"/>
+    <!-- eyes with magenta glow -->
+    <rect x="9" y="12" width="2" height="1" fill="#ff2bd6"/>
+    <rect x="13" y="12" width="2" height="1" fill="#ff2bd6"/>
+    <!-- visor headset -->
+    <rect x="8" y="11" width="8" height="1" fill="#12121f"/>
+    <!-- mouth -->
+    <rect x="11" y="14" width="2" height="1" fill="#b06a52"/>
+
+    <!-- head right side -->
+    <rect x="0" y="8" width="8" height="8" fill="#f2c9a8"/>
+    <rect x="0" y="8" width="8" height="3" fill="#19f0ff"/>
+    <rect x="0" y="8" width="8" height="1" fill="#7dfcff"/>
+    <rect x="5" y="11" width="3" height="1" fill="#12121f"/>
+    <!-- head left side -->
+    <rect x="16" y="8" width="8" height="8" fill="#f2c9a8"/>
+    <rect x="16" y="8" width="8" height="3" fill="#19f0ff"/>
+    <rect x="16" y="8" width="8" height="1" fill="#7dfcff"/>
+    <rect x="16" y="11" width="3" height="1" fill="#12121f"/>
+    <!-- head back -->
+    <rect x="24" y="8" width="8" height="8" fill="#f2c9a8"/>
+    <rect x="24" y="8" width="8" height="4" fill="#19f0ff"/>
+    <rect x="24" y="8" width="8" height="1" fill="#7dfcff"/>
+    <rect x="27" y="11" width="2" height="3" fill="#0bb8c9"/>
+    <!-- head top -->
+    <rect x="8" y="0" width="8" height="8" fill="#19f0ff"/>
+    <rect x="8" y="0" width="8" height="1" fill="#7dfcff"/>
+    <rect x="11" y="3" width="2" height="2" fill="#0bb8c9"/>
+    <!-- head bottom -->
+    <rect x="16" y="0" width="8" height="8" fill="#d9a684"/>
+  </g>
+
+  <!-- ================= HAT LAYER (front 40,8): glowing visor ================= -->
+  <g>
+    <rect x="40" y="8" width="8" height="8" fill="none"/>
+    <rect x="40" y="11" width="8" height="2" fill="#2b1a4d" opacity="0.9"/>
+    <rect x="41" y="12" width="6" height="1" fill="#ff2bd6" opacity="0.8"/>
+  </g>
+
+  <!-- ================= BODY (front 20,20) ================= -->
+  <g>
+    <rect x="20" y="20" width="8" height="12" fill="#161630"/>
+    <!-- neon jacket trim -->
+    <rect x="20" y="20" width="8" height="1" fill="#19f0ff"/>
+    <rect x="23" y="21" width="1" height="10" fill="#ff2bd6"/>
+    <rect x="20" y="24" width="8" height="1" fill="#19f0ff" opacity="0.7"/>
+    <rect x="20" y="31" width="8" height="1" fill="#ff2bd6"/>
+    <!-- glyph on chest -->
+    <rect x="25" y="25" width="2" height="1" fill="#7dfcff"/>
+    <rect x="25" y="27" width="1" height="2" fill="#7dfcff"/>
+    <rect x="27" y="26" width="1" height="2" fill="#7dfcff"/>
+    <!-- body back -->
+    <rect x="32" y="20" width="8" height="12" fill="#12122a"/>
+    <rect x="32" y="20" width="8" height="1" fill="#19f0ff"/>
+    <rect x="35" y="25" width="2" height="4" fill="#ff2bd6"/>
+    <rect x="32" y="31" width="8" height="1" fill="#ff2bd6"/>
+    <!-- body right / left -->
+    <rect x="16" y="20" width="4" height="12" fill="#161630"/>
+    <rect x="16" y="20" width="4" height="1" fill="#19f0ff"/>
+    <rect x="16" y="31" width="4" height="1" fill="#ff2bd6"/>
+    <rect x="28" y="20" width="4" height="12" fill="#161630"/>
+    <rect x="28" y="20" width="4" height="1" fill="#19f0ff"/>
+    <rect x="28" y="31" width="4" height="1" fill="#ff2bd6"/>
+    <!-- body top / bottom -->
+    <rect x="20" y="16" width="8" height="4" fill="#1c1c3a"/>
+    <rect x="20" y="32" width="8" height="4" fill="#101024"/>
+  </g>
+
+  <!-- ================= ARM RIGHT (front 44,20) ================= -->
+  <g>
+    <rect x="44" y="20" width="4" height="12" fill="#161630"/>
+    <rect x="44" y="20" width="4" height="1" fill="#19f0ff"/>
+    <!-- sleeve end -->
+    <rect x="44" y="26" width="4" height="1" fill="#ff2bd6"/>
+    <!-- neon glove -->
+    <rect x="44" y="29" width="4" height="3" fill="#f2c9a8"/>
+    <rect x="44" y="29" width="4" height="1" fill="#ff2bd6"/>
+    <!-- arm back -->
+    <rect x="52" y="20" width="4" height="12" fill="#12122a"/>
+    <rect x="52" y="20" width="4" height="1" fill="#19f0ff"/>
+    <rect x="52" y="26" width="4" height="1" fill="#ff2bd6"/>
+    <!-- arm sides -->
+    <rect x="40" y="20" width="4" height="12" fill="#161630"/>
+    <rect x="40" y="20" width="4" height="1" fill="#19f0ff"/>
+    <rect x="40" y="26" width="4" height="1" fill="#ff2bd6"/>
+    <rect x="48" y="20" width="4" height="12" fill="#161630"/>
+    <rect x="48" y="20" width="4" height="1" fill="#19f0ff"/>
+    <rect x="48" y="26" width="4" height="1" fill="#ff2bd6"/>
+    <!-- arm top / bottom -->
+    <rect x="44" y="16" width="4" height="4" fill="#1c1c3a"/>
+    <rect x="48" y="16" width="4" height="4" fill="#f2c9a8"/>
+  </g>
+
+  <!-- ================= ARM LEFT (front 36,52) ================= -->
+  <g>
+    <rect x="36" y="52" width="4" height="12" fill="#161630"/>
+    <rect x="36" y="52" width="4" height="1" fill="#19f0ff"/>
+    <rect x="36" y="58" width="4" height="1" fill="#ff2bd6"/>
+    <rect x="36" y="61" width="4" height="1" fill="#f2c9a8"/>
+    <rect x="36" y="61" width="4" height="1" fill="#ff2bd6"/>
+    <!-- arm back -->
+    <rect x="44" y="52" width="4" height="12" fill="#12122a"/>
+    <rect x="44" y="52" width="4" height="1" fill="#19f0ff"/>
+    <rect x="44" y="58" width="4" height="1" fill="#ff2bd6"/>
+    <rect x="44" y="61" width="4" height="1" fill="#f2c9a8"/>
+    <rect x="44" y="61" width="4" height="1" fill="#ff2bd6"/>
+    <!-- arm sides -->
+    <rect x="32" y="52" width="4" height="12" fill="#161630"/>
+    <rect x="32" y="52" width="4" height="1" fill="#19f0ff"/>
+    <rect x="32" y="58" width="4" height="1" fill="#ff2bd6"/>
+    <rect x="32" y="61" width="4" height="1" fill="#f2c9a8"/>
+    <rect x="32" y="61" width="4" height="1" fill="#ff2bd6"/>
+    <rect x="40" y="52" width="4" height="12" fill="#161630"/>
+    <rect x="40" y="52" width="4" height="1" fill="#19f0ff"/>
+    <rect x="40" y="58" width="4" height="1" fill="#ff2bd6"/>
+    <rect x="40" y="61" width="4" height="1" fill="#f2c9a8"/>
+    <rect x="40" y="61" width="4" height="1" fill="#ff2bd6"/>
+    <!-- arm top / bottom -->
+    <rect x="36" y="48" width="4" height="4" fill="#1c1c3a"/>
+    <rect x="40" y="48" width="4" height="4" fill="#f2c9a8"/>
+  </g>
+
+  <!-- ================= LEG RIGHT (front 4,20) ================= -->
+  <g>
+    <rect x="4" y="20" width="4" height="12" fill="#0e0e22"/>
+    <rect x="4" y="20" width="4" height="1" fill="#19f0ff"/>
+    <!-- neon stripe -->
+    <rect x="5" y="23" width="1" height="8" fill="#19f0ff"/>
+    <!-- sneaker -->
+    <rect x="4" y="30" width="4" height="2" fill="#f5f5fa"/>
+    <rect x="4" y="30" width="4" height="1" fill="#ff2bd6"/>
+    <!-- leg back -->
+    <rect x="12" y="20" width="4" height="12" fill="#0b0b1c"/>
+    <rect x="12" y="20" width="4" height="1" fill="#19f0ff"/>
+    <rect x="13" y="23" width="1" height="8" fill="#19f0ff"/>
+    <rect x="12" y="30" width="4" height="2" fill="#f5f5fa"/>
+    <rect x="12" y="30" width="4" height="1" fill="#ff2bd6"/>
+    <!-- leg sides -->
+    <rect x="0" y="20" width="4" height="12" fill="#0e0e22"/>
+    <rect x="0" y="20" width="4" height="1" fill="#19f0ff"/>
+    <rect x="2" y="23" width="1" height="8" fill="#19f0ff"/>
+    <rect x="0" y="30" width="4" height="2" fill="#f5f5fa"/>
+    <rect x="0" y="30" width="4" height="1" fill="#ff2bd6"/>
+    <rect x="8" y="20" width="4" height="12" fill="#0e0e22"/>
+    <rect x="8" y="20" width="4" height="1" fill="#19f0ff"/>
+    <rect x="8" y="23" width="1" height="8" fill="#19f0ff"/>
+    <rect x="8" y="30" width="4" height="2" fill="#f5f5fa"/>
+    <rect x="8" y="30" width="4" height="1" fill="#ff2bd6"/>
+    <!-- leg top / bottom -->
+    <rect x="4" y="16" width="4" height="4" fill="#10102a"/>
+    <rect x="8" y="16" width="4" height="4" fill="#f5f5fa"/>
+  </g>
+
+  <!-- ================= LEG LEFT (front 20,52) ================= -->
+  <g>
+    <rect x="20" y="52" width="4" height="12" fill="#0e0e22"/>
+    <rect x="20" y="52" width="4" height="1" fill="#19f0ff"/>
+    <rect x="21" y="55" width="1" height="8" fill="#19f0ff"/>
+    <rect x="20" y="62" width="4" height="2" fill="#f5f5fa"/>
+    <rect x="20" y="62" width="4" height="1" fill="#ff2bd6"/>
+    <!-- leg back -->
+    <rect x="28" y="52" width="4" height="12" fill="#0b0b1c"/>
+    <rect x="28" y="52" width="4" height="1" fill="#19f0ff"/>
+    <rect x="29" y="55" width="1" height="8" fill="#19f0ff"/>
+    <rect x="28" y="62" width="4" height="2" fill="#f5f5fa"/>
+    <rect x="28" y="62" width="4" height="1" fill="#ff2bd6"/>
+    <!-- leg sides -->
+    <rect x="16" y="52" width="4" height="12" fill="#0e0e22"/>
+    <rect x="16" y="52" width="4" height="1" fill="#19f0ff"/>
+    <rect x="18" y="55" width="1" height="8" fill="#19f0ff"/>
+    <rect x="16" y="62" width="4" height="2" fill="#f5f5fa"/>
+    <rect x="16" y="62" width="4" height="1" fill="#ff2bd6"/>
+    <rect x="24" y="52" width="4" height="12" fill="#0e0e22"/>
+    <rect x="24" y="52" width="4" height="1" fill="#19f0ff"/>
+    <rect x="24" y="55" width="1" height="8" fill="#19f0ff"/>
+    <rect x="24" y="62" width="4" height="2" fill="#f5f5fa"/>
+    <rect x="24" y="62" width="4" height="1" fill="#ff2bd6"/>
+    <!-- leg top / bottom -->
+    <rect x="20" y="48" width="4" height="4" fill="#10102a"/>
+    <rect x="24" y="48" width="4" height="4" fill="#f5f5fa"/>
+  </g>
+</svg>
